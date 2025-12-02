@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+db:
+image: mysql:8.0
+environment:
+MYSQL_ROOT_PASSWORD: senha
+volumes:
+- ./schema.sql:/docker-entrypoint-initdb.d/schema.sql
+ports:
+- "3306:3306"
+web:
+build: .
+command: python app.py
+volumes:
+- .:/app
+ports:
+- "5000:5000"
+depends_on:
+- db

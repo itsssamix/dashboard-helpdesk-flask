@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Dashboard Helpdesk</title>
+</head>
+<body>
+<h1>Dashboard - Chamados</h1>
+<p>Total de chamados: {{ total }}</p>
+<ul>
+{% for row in stats %}
+<li>{{ row.status }}: {{ row.total }}</li>
+{% endfor %}
+</ul>
+<p>Rodando com Flask + MySQL</p>
+</body>
+</html>
