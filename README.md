@@ -1,7 +1,7 @@
 Dashboard Helpdesk (Flask + MySQL)
 
 
-Mostra um dashboard simples com métricas de chamados helpdesk!
+Mostra um dashboard simples com métricas de chamados helpdesk (os dados das tabelas foram inseridos em forma de ficção)
 
 
 ## Como rodar (local)
@@ -15,3 +15,4 @@ Mostra um dashboard simples com métricas de chamados helpdesk!
 - Python, Flask
 - MySQL (schema + seed)
 - HTML básico
+
